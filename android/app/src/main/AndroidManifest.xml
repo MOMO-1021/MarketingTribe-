@@ -32,7 +32,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
                     android:scheme="https"
-                    android:host="marketingtribe-momo-1021.netlify.app" />
+                    android:host="marketingtribe.netlify.app" />
             </intent-filter>
 
             <intent-filter>

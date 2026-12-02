@@ -5,7 +5,10 @@ import { acknowledgeWelcome } from "@/lib/actions";
 import { getWelcomePost } from "@/lib/db";
 import { getCurrentUser } from "@/lib/session";
 
-export const metadata: Metadata = { title: "A note before you start" };
+export const metadata: Metadata = {
+  title: "A note before you start",
+  robots: { index: false, follow: false },
+};
 
 export default async function WelcomePage() {
   const user = await getCurrentUser();

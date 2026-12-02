@@ -38,7 +38,7 @@ The script loads `DATABASE_URL` from `.env.local`. It aborts if the Neon databas
    | `SMTP_USER` | Dedicated Gmail account address |
    | `SMTP_APP_PASSWORD` | Google App Password (not the Gmail sign-in password) |
    | `EMAIL_FROM` | `MarketingTribe <same-address-as-SMTP_USER>` |
-   | `APP_URL` | `https://marketingtribe-momo-1021.netlify.app` |
+   | `APP_URL` | `https://marketingtribe.netlify.app` |
 
    Generate three separate secrets locally with:
 

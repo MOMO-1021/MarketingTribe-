@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Wordmark } from "@/components/wordmark";
 
-export const metadata: Metadata = { title: "Check your email" };
+export const metadata: Metadata = {
+  title: "Check your email",
+  robots: { index: false, follow: false },
+};
 
 export default function ForgotPasswordSentPage() {
   return (

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Newsreader, Outfit } from "next/font/google";
+import { getSiteOrigin } from "@/lib/site-url";
 import "./globals.css";
 
 const serif = Newsreader({
@@ -17,10 +18,11 @@ const sans = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(getSiteOrigin()),
   applicationName: "MarketingTribe",
   title: { default: "MarketingTribe", template: "%s · MarketingTribe" },
   description: "A small, account-only room for marketers in India.",
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
